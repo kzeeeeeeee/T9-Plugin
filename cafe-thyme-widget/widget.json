@@ -1,1 +1,26 @@
-{"skill": "73165ebf.602c3a4f", "harness": "1.1", "name": "Cafe Thyme Order", "prompt": "Make me an iPhone widget for my weekly Cafe Thyme coffee order: due Sunday 2:30pm for Tuesday delivery, opens my order page, matches the cafe thyme logo (warm grey, white serif).", "look": {"level": 3, "style": "Sign board", "idea": "When this week's coffee order is due, and sent", "hero": "Days to Sunday's order, under 'Coffee order'", "archetype": "number", "palette": "the logo's warm grey ground, white ink, white button with grey text, deeper grey in dark mode", "type": "serif, hero bold"}, "hosts": [], "location": false, "settings": [], "connector": null, "updates": [{"kind": "clock", "origin": "inferred", "every": 1440}]}
+{
+ "skill": "73165ebf.054be274",
+ "harness": "1.1",
+ "name": "Cafe Thyme Order",
+ "prompt": "Make me an iPhone widget for my weekly Cafe Thyme coffee order: due Sunday 2:30pm for Tuesday delivery, opens my order page, matches the cafe thyme logo (warm grey, white serif).",
+ "look": {
+  "level": 3,
+  "style": "Sign board",
+  "idea": "When this week's coffee order is due, and sent",
+  "hero": "Days to Sunday's order, under 'Coffee order'",
+  "archetype": "number",
+  "palette": "the logo's warm grey ground, white ink, white button with grey text, deeper grey in dark mode",
+  "type": "serif, hero bold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
